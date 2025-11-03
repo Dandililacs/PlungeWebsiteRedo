@@ -23,13 +23,13 @@ body {
     min-height: 100vh;
     height: 100%;
     font-family: 'Fredoka One', sans-serif;
-    background: linear-gradient(135deg, #f6a5fd, #a8f1ed);
-    background-size: cover;
-    color: #4f2f2f;
-    overflow-x: hidden;
+    color: #69552b;
+    background-color: linear-gradient(135deg, #f6a5fd, #a8f1ed);
+    background-image: url(Sprinkles.png), linear-gradient(135deg, #c8f8f6, #d1f7f5);
+    animation: fallDown 80s linear infinite;
 }
 
-body {
+body {                      
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -51,14 +51,6 @@ br {
     background: url('../images/cookie-stack.png') repeat-y center/contain;
     z-index: 1;
     opacity: 0.8;
-}
-
-.cookie-border-left {
-    left: 0;
-}
-
-.cookie-border-right {
-    right: 0;
 }
 
 .logo {
@@ -241,11 +233,73 @@ br {
     }
   }
   .cutterInfo{
+    align-content: center;
     display: flex;
     gap: 80px;
     padding: 80px;
     width: 80%;
     margin: 0 auto;
-
+    font-size:larger;
+   
+}
+.cutterText{
+  padding-top:30px ;
+}
+.tutorialInfo{
+    align-content: center;
+    display: flex;
+    gap: 80px;
+    padding: 80px;
+    width: 80%;
+    margin: 0 auto;
+    font-size:larger;
+}
+.tutorialText{
+  padding-top:30px;
+}
+@keyframes fallDown{
+    0%{
+        background-position:center top;
+    }
+    100%{
+        background-position:center -150%;
+    }
+}
+/*This is also mostlycopied from StackOverflow*/
+#lilMovingThingy {
+  height: 200px;
+  background: rgba(239, 236, 235, 0.4);
+  position:absolute;
+  overflow:hidden;
+  overflow: hidden;
+  overflow-y: hidden;
+  white-space:nowrap;
+  
+  
+  /* added */
+  left: 0;
+  bottom:-1600px;
+  animation-name: scroll;
+  animation-duration: 30s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+#lilMovingThingy img {
+  height: 100%;
+  margin:10px;
+ 
+}
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-20%);
+  }
+}
+.galleryTitle{
+  background: rgba(254, 214, 243, 0.4);
+  width:100%;
+  padding-bottom: 7px;
 }
   
